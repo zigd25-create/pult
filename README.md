@@ -30,7 +30,11 @@ The latest version is on the [Releases](https://github.com/zigd25-create/pult/re
 - **Portable**, `Pult-…-portable.zip`: unpack into any folder (or onto a USB drive) and run `pult.exe`. All files are kept next to it, so moving Pult means copying the folder.
 - **Installer**, `Pult-…-setup.exe`: installs for the current user, without administrator rights, with a Start menu shortcut and removal through Windows Settings.
 
-Requirements: Windows 10 or 11, 64-bit, with Microsoft Edge WebView2 Runtime (built into Windows 11 and up-to-date Windows 10; the installer adds it if it is missing).
+Requirements:
+
+- Windows 10 (version 1803 or later) or Windows 11, 64-bit; Windows Server 2016, 2019 or 2022 with the desktop (not Server Core).
+- Microsoft Edge WebView2 Runtime. It is built into Windows 11 and comes with updates on most Windows 10; servers and Windows 10 without updates often lack it. The installer downloads and adds it when it is missing (this needs the internet and can take several minutes); for the portable version, install it from Microsoft ("WebView2 Runtime", Evergreen Standalone Installer, x64).
+- If right after WebView2 was installed Pult stays in the tray and its window does not open, quit it (Quit in the tray menu, or end pult.exe in Task Manager if the menu does not respond) and start it again.
 
 ## Screenshots
 
