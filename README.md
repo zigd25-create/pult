@@ -8,6 +8,7 @@
 
 <p align="center">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-dea584?logo=rust&logoColor=black">
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24c8db">
   <img alt="License: freeware" src="https://img.shields.io/badge/license-freeware-6d28d9">
 </p>
@@ -21,6 +22,8 @@
 A connection manager for Windows. RDP starts through `mstsc`, everything else through programs from your own list (PuTTY / KiTTy for SSH and Telnet, WinBox, Firefox, VLC…). Each program starts with its own command-line switches and parameters, and Pult fills in the connection's address, port, login, password and other fields: see [Template examples](#template-examples). Connections are kept in Pult's own file; they can be loaded from a CSV table and moved between computers with a password-protected export.
 
 The interface is in English (default) and Russian: the language is chosen in Settings → General and changes at once in all windows, the tray icon menu and the program's messages.
+
+Pult is written in Rust on Tauri 2, with the interface in Svelte 5: a single exe of about 6 MB that starts instantly and needs no .NET or Java.
 
 
 ## Download
